@@ -31,3 +31,10 @@
 - One listener, and the links found are not proof of cause.
 - History before 2023 is thin, so "new artist" is overstated in the early years.
 - No genre, sound or mood data.
+
+
+## Author
+
+Ayodele Chimunda ·
+[LinkedIn](https://www.linkedin.com/in/ayodele-chimunda/) ·
+[Portfolio](https://deleisofficial.github.io)
