@@ -1,11 +1,12 @@
 # How I listen: my Spotify history, 2023 to 2026
-**Tools:** Python (pandas), SQL (PostgreSQL), Power BI. **Data:** my Spotify Extended streaming history: 47,537 music plays, about 1,921 hours, up to 24 December 2026.
+**Tools:** Python (pandas), SQL (PostgreSQL), Power BI. 
+**Data:** my Spotify Extended streaming history: 47,537 music plays, about 1,921 hours, up to 24 December 2026.
 
 ## Findings
 1. **2024 was my heaviest year**, with about 704 hours, against 579 in 2025 and 569 in 2026. 2023 has only 70.
 2. **My taste has settled.** Artists first heard that year made up 46% of listening in 2024, 10% in 2025 and 5% in 2026. Drake and J. Cole led both 2025 and 2026.
-3. **I am mostly a morning listener.** 9 am is my biggest hour, and 4 am my quietest.
-4. **My phone dominates.** At 8 am, Android is 92% of listening; at 2 am, Windows rises to about 40%.
+3. **I am a morning listener.** 9 am is my biggest hour, and 4 am my quietest.
+4. **My phone dominates.** During the day from 8 am, 92% of listening is with my phone; then in the afternoon while at work, my laptop (Windows) rises to about 40%.
 5. **Shuffle goes with skipping more than familiarity does.** I skipped 36% of shuffled plays and 20% of others, while first-time songs (26%) and songs with 20+ earlier plays (23%) were close.
 
 6. **I have intense obsessions.** I played "The Bad Guy" by Rzla 90 times (30 seconds or more each) on 25 February 2026.
